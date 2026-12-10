@@ -12,12 +12,15 @@ always takes a deliberate restart of the robot and the sender.
 
 Tested on a Unitree G1 EDU U6.
 
-<p>
-  <img src="docs/demo.gif" alt="Demo: the button puts the G1 into damped mode" width="41%" align="left">
-  <img src="docs/sender_and_receiver.jpg" alt="Sender and receiver" width="58%" align="right">
-  <img src="docs/receiver_mounted.jpeg" alt="Receiver mounted on the robot" width="58%" align="right" vspace="8">
-  <br clear="all">
-</p>
+<table>
+  <tr>
+    <td><img src="docs/demo.gif" alt="Demo: the button puts the G1 into damped mode" width="292"></td>
+    <td>
+      <img src="docs/sender_and_receiver.jpg" alt="Sender and receiver" width="420"><br>
+      <img src="docs/receiver_mounted.jpeg" alt="Receiver mounted on the robot" width="420">
+    </td>
+  </tr>
+</table>
 
 This repository contains the firmware, the KiCad project of the PCB, the 3D-printed enclosures,
 the assembly instructions and the tests to run before using it on a robot.
