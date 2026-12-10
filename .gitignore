@@ -1,0 +1,20 @@
+# MAC addresses of your own board pair (template: pairing_local.example.h)
+pairing_local.h
+
+# Build output
+build/
+*.bin
+*.elf
+*.map
+
+# KiCad local files (history, view settings, locks, caches, backups)
+.history/
+*.kicad_prl
+*.lck
+fp-info-cache
+*-backups/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
